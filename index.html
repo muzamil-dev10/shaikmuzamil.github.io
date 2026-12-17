@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaik Muzamil | Portfolio</title>
+  <meta name="description" content="Shaik Muzamil, Computer Science student and Java backend developer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#home" class="logo">SM<span>.</span></a>
+      <button id="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="hello">Hello, I'm</p>
+      <h1>Shaik Muzamil</h1>
+      <h2><span id="typed">Java Backend Developer</span><span class="cursor">|</span></h2>
+      <p class="intro">Computer Science student who enjoys building REST APIs and database-driven applications with Java and Spring Boot.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">View My Work</a>
+        <a class="btn" href="#contact">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about" class="reveal">
+      <h3>About Me</h3>
+      <p>I am pursuing a B.Tech in Computer Science and Engineering at Puducherry Technological University (2024–2028). My focus is backend development: designing clean APIs, working with relational databases and organising code in a layered architecture.</p>
+      <p>I have a foundation in data structures, algorithms and SQL, and I am looking for internship opportunities where I can learn and contribute.</p>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h3>Technical Skills</h3>
+      <div class="grid">
+        <article class="card"><h4>Programming</h4><ul class="tags"><li>Java</li><li>C++</li><li>SQL</li></ul></article>
+        <article class="card"><h4>Backend</h4><ul class="tags"><li>Spring Boot</li><li>Spring MVC</li><li>REST API</li><li>JDBC</li></ul></article>
+        <article class="card"><h4>Databases</h4><ul class="tags"><li>PostgreSQL</li><li>MySQL</li></ul></article>
+        <article class="card"><h4>Tools</h4><ul class="tags"><li>Postman</li><li>Eclipse</li><li>Git</li><li>Maven</li></ul></article>
+        <article class="card"><h4>Core CS</h4><ul class="tags"><li>DSA</li><li>OOP</li><li>DBMS</li><li>Operating Systems</li></ul></article>
+        <article class="card"><h4>Soft Skills</h4><ul class="tags"><li>Problem Solving</li><li>Teamwork</li><li>Communication</li><li>Quick Learning</li><li>Analytical Thinking</li></ul></article>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h3>Project</h3>
+      <article class="card">
+        <h4>Solar Panel Management System</h4>
+        <p class="muted">A backend application for monitoring and managing solar panel information.</p>
+        <ul class="points">
+          <li>Built CRUD operations with Spring Boot, Spring MVC and Spring Data JPA.</li>
+          <li>Designed REST APIs for panel registration, status updates and performance tracking.</li>
+          <li>Integrated PostgreSQL using JPA/Hibernate for persistent storage.</li>
+          <li>Tested APIs with Postman using a Controller–Service–Repository–Model structure.</li>
+        </ul>
+        <ul class="tags"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+        <a class="link" href="https://github.com/muzamil-dev10" target="_blank" rel="noopener">See my GitHub &rarr;</a>
+      </article>
+    </section>
+
+    <section id="education" class="reveal">
+      <h3>Education</h3>
+      <article class="card">
+        <h4>B.Tech, Computer Science and Engineering</h4>
+        <p>Puducherry Technological University</p>
+        <p class="muted">2024–2028 · CGPA: 8.0</p>
+        <p class="muted">Coursework: Operating Systems, DBMS, Object-Oriented Programming, Data Structures &amp; Algorithms, Computer Networks (ongoing)</p>
+      </article>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h3>Get In Touch</h3>
+      <p>Have an internship opportunity or a project idea? Send me a message.</p>
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input id="name" required>
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" required></textarea>
+        <button class="btn primary" type="submit">Open in Email App</button>
+      </form>
+      <p class="socials">
+        <a href="mailto:shaik.muzamil200621@gmail.com">shaik.muzamil200621@gmail.com</a>
+        <a href="https://github.com/muzamil-dev10" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/muzamil-dev10" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year">2026</span> Shaik Muzamil</footer>
+  <script src="script.js"></script>
+</body>
+</html>
